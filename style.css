@@ -1,0 +1,14 @@
+body { margin:0; font-family:'Segoe UI', sans-serif; background:#36393F; color:#fff; display:flex; height:100vh; }
+#sidebar { width:250px; background:#2F3136; display:flex; flex-direction:column; padding:10px; }
+#channelList, #memberList { margin-top:10px; }
+#chatArea { flex-grow:1; display:flex; flex-direction:column; }
+#messages { flex-grow:1; padding:20px; overflow-y:auto; }
+.message { margin:5px 0; background:#40444B; padding:10px; border-radius:8px; max-width:70%; }
+.username { font-weight:bold; margin-bottom:3px; }
+#inputArea { display:flex; padding:10px; background:#2F3136; }
+#input { flex-grow:1; padding:10px; background:#40444B; border:none; border-radius:5px; color:#fff; font-size:1rem; }
+#send { margin-left:10px; background:#5865F2; border:none; padding:10px 20px; color:#fff; cursor:pointer; border-radius:5px; }
+#send:hover { background:#4752C4; }
+button { background:#5865F2; border:none; color:#fff; padding:5px 10px; margin:3px 0; cursor:pointer; border-radius:5px; }
+button:hover { background:#4752C4; }
+.link-btn { font-size:0.8rem; margin-left:8px; cursor:pointer; color:#00AFF4; }
